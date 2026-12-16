@@ -42,7 +42,7 @@ spec:
         - application: kabal-api
         - application: klage-kodeverk-api
         - application: nav-dekoratoren
-          namespace: personbruker
+          namespace: navno
   envFrom:
     - secret: slack-url
   observability:
