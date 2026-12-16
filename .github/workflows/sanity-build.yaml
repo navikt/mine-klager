@@ -5,6 +5,8 @@ on: [pull_request]
 jobs:
   sanity-build:
     name: Sanity Build
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
